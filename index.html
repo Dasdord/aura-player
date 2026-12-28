@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover: интерфейс заходит под вырез/Dynamic Island, отступы задают env(safe-area-inset-*) -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <title>Aura Player</title>
+    <meta name="description" content="Плеер локальной музыки: альбомы, плейлисты, эквалайзер — работает без интернета" />
+    <meta name="theme-color" content="#0b0b10" />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+
+    <!-- iOS: запуск с экрана «Домой» как отдельное приложение -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Aura" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <!-- Без автоопределения телефонов/адресов в названиях треков -->
+    <meta name="format-detection" content="telephone=no, address=no, email=no" />
+    <!-- Ссылку на манифест и регистрацию Service Worker добавляет vite-plugin-pwa при сборке -->
+    <script type="module" crossorigin src="./assets/index-TJsrtqPX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BeKi9cou.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <!-- Скажет, если основной скрипт не запустится -->
+    <script src="./boot-guard.js"></script>
+  </body>
+</html>
